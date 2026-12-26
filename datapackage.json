@@ -9,7 +9,12 @@
  "update_frequency": "Irregular",
  "temporal_coverage": "N/A",
  "spatial_coverage": "N/A",
- "license": "John Snow Labs Standard License",
+ "licenses": [
+  {
+   "name": "other-closed",
+   "title": "John Snow Labs Standard License"
+  }
+ ],
  "sources": [
   {
    "title": "John Snow Labs"
